@@ -14,7 +14,7 @@ namespace PraktikumADO
     public partial class Form1 : Form
     {
         SqlConnection conn;
-        SqlConnection cmd;
+        SqlCommand cmd;
   
         public Form1()
         {
@@ -40,6 +40,28 @@ namespace PraktikumADO
                 Koneksi();
                 conn.Open();
                 MessageBox.Show("Koneksi Berhasil");
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        private void btnHitungMhs_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+
+                string query = "SELECT COUNT(*) FROM Mahasiswa";
+
+                cmd = new SqlCommand(query, conn);
+
+                int jumlah = (int)cmd.ExecuteScalar();
+                txtHasil.Text = jumlah.ToString();
+
                 conn.Close();
             }
             catch (Exception ex)
