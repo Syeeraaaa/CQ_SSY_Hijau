@@ -25,5 +25,10 @@ namespace PraktikumADO
         {
 
         }
+
+        private void Koneksi()
+        {
+
+        }
     }
 }
