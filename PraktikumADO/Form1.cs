@@ -39,6 +39,7 @@ namespace PraktikumADO
             {
                 Koneksi();
                 conn.Open();
+                MessageBox.Show("Koneksi Berhasil");
             }
         }
     }
