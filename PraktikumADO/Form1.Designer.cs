@@ -87,6 +87,7 @@
             this.btnUpdateMK.TabIndex = 4;
             this.btnUpdateMK.Text = "Update Mk";
             this.btnUpdateMK.UseVisualStyleBackColor = true;
+            this.btnUpdateMK.Click += new System.EventHandler(this.btnUpdateMK_Click);
             // 
             // btnTambahProdi
             // 
