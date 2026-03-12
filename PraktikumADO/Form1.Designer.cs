@@ -32,15 +32,16 @@
             this.btnHitungMhs = new System.Windows.Forms.Button();
             this.btnHitungMK = new System.Windows.Forms.Button();
             this.btnUpdate = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.txtHasil = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.btnUpdateMK = new System.Windows.Forms.Button();
+            this.btnTambahProdi = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txtHasil = new System.Windows.Forms.TextBox();
+            this.btnHtiungDosen = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnConnect
             // 
-            this.btnConnect.Location = new System.Drawing.Point(62, 335);
+            this.btnConnect.Location = new System.Drawing.Point(62, 292);
             this.btnConnect.Name = "btnConnect";
             this.btnConnect.Size = new System.Drawing.Size(86, 30);
             this.btnConnect.TabIndex = 0;
@@ -50,7 +51,7 @@
             // 
             // btnHitungMhs
             // 
-            this.btnHitungMhs.Location = new System.Drawing.Point(214, 335);
+            this.btnHitungMhs.Location = new System.Drawing.Point(214, 292);
             this.btnHitungMhs.Name = "btnHitungMhs";
             this.btnHitungMhs.Size = new System.Drawing.Size(121, 30);
             this.btnHitungMhs.TabIndex = 1;
@@ -60,7 +61,7 @@
             // 
             // btnHitungMK
             // 
-            this.btnHitungMK.Location = new System.Drawing.Point(396, 335);
+            this.btnHitungMK.Location = new System.Drawing.Point(396, 292);
             this.btnHitungMK.Name = "btnHitungMK";
             this.btnHitungMK.Size = new System.Drawing.Size(136, 30);
             this.btnHitungMK.TabIndex = 2;
@@ -70,58 +71,70 @@
             // 
             // btnUpdate
             // 
-            this.btnUpdate.Location = new System.Drawing.Point(616, 335);
+            this.btnUpdate.Location = new System.Drawing.Point(616, 292);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(96, 30);
+            this.btnUpdate.Size = new System.Drawing.Size(104, 30);
             this.btnUpdate.TabIndex = 3;
             this.btnUpdate.Text = "Update";
             this.btnUpdate.UseVisualStyleBackColor = true;
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
-            // button5
+            // btnUpdateMK
             // 
-            this.button5.Location = new System.Drawing.Point(295, 415);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(75, 23);
-            this.button5.TabIndex = 4;
-            this.button5.Text = "button5";
-            this.button5.UseVisualStyleBackColor = true;
+            this.btnUpdateMK.Location = new System.Drawing.Point(312, 373);
+            this.btnUpdateMK.Name = "btnUpdateMK";
+            this.btnUpdateMK.Size = new System.Drawing.Size(122, 38);
+            this.btnUpdateMK.TabIndex = 4;
+            this.btnUpdateMK.Text = "Update Mk";
+            this.btnUpdateMK.UseVisualStyleBackColor = true;
             // 
-            // button6
+            // btnTambahProdi
             // 
-            this.button6.Location = new System.Drawing.Point(440, 414);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(75, 23);
-            this.button6.TabIndex = 5;
-            this.button6.Text = "button6";
-            this.button6.UseVisualStyleBackColor = true;
+            this.btnTambahProdi.Location = new System.Drawing.Point(495, 370);
+            this.btnTambahProdi.Name = "btnTambahProdi";
+            this.btnTambahProdi.Size = new System.Drawing.Size(128, 39);
+            this.btnTambahProdi.TabIndex = 5;
+            this.btnTambahProdi.Text = "Tambah Prodi";
+            this.btnTambahProdi.UseVisualStyleBackColor = true;
+            this.btnTambahProdi.Click += new System.EventHandler(this.btnTambahProdi_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(62, 124);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(100, 32);
+            this.label1.TabIndex = 6;
+            this.label1.Text = "HASIL";
             // 
             // txtHasil
             // 
-            this.txtHasil.AutoSize = true;
-            this.txtHasil.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtHasil.Location = new System.Drawing.Point(62, 124);
+            this.txtHasil.Location = new System.Drawing.Point(179, 124);
             this.txtHasil.Name = "txtHasil";
-            this.txtHasil.Size = new System.Drawing.Size(100, 32);
-            this.txtHasil.TabIndex = 6;
-            this.txtHasil.Text = "HASIL";
+            this.txtHasil.Size = new System.Drawing.Size(374, 26);
+            this.txtHasil.TabIndex = 7;
             // 
-            // textBox1
+            // btnHtiungDosen
             // 
-            this.textBox1.Location = new System.Drawing.Point(179, 124);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(374, 26);
-            this.textBox1.TabIndex = 7;
+            this.btnHtiungDosen.Location = new System.Drawing.Point(112, 373);
+            this.btnHtiungDosen.Name = "btnHtiungDosen";
+            this.btnHtiungDosen.Size = new System.Drawing.Size(142, 38);
+            this.btnHtiungDosen.TabIndex = 8;
+            this.btnHtiungDosen.Text = "Hitung Dosen";
+            this.btnHtiungDosen.UseVisualStyleBackColor = true;
+            this.btnHtiungDosen.Click += new System.EventHandler(this.btnHtiungDosen_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.btnHtiungDosen);
             this.Controls.Add(this.txtHasil);
-            this.Controls.Add(this.button6);
-            this.Controls.Add(this.button5);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.btnTambahProdi);
+            this.Controls.Add(this.btnUpdateMK);
             this.Controls.Add(this.btnUpdate);
             this.Controls.Add(this.btnHitungMK);
             this.Controls.Add(this.btnHitungMhs);
@@ -140,10 +153,11 @@
         private System.Windows.Forms.Button btnHitungMhs;
         private System.Windows.Forms.Button btnHitungMK;
         private System.Windows.Forms.Button btnUpdate;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Label txtHasil;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Button btnUpdateMK;
+        private System.Windows.Forms.Button btnTambahProdi;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox txtHasil;
+        private System.Windows.Forms.Button btnHtiungDosen;
     }
 }
 
