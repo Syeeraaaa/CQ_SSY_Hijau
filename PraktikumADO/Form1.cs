@@ -13,6 +13,8 @@ namespace PraktikumADO
 {
     public partial class Form1 : Form
     {
+        SqlConnection conn;
+  
         public Form1()
         {
             InitializeComponent();
