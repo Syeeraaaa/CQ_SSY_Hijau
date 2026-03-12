@@ -28,7 +28,9 @@ namespace PraktikumADO
 
         private void Koneksi()
         {
-
+            conn = new SqlConnection(
+                "Data Source=DESKTOP-A1J1BDF\\SYEERA;Initial Catalog=DBAkademikADO;Integrated Security=True"
+                );
         }
     }
 }
